@@ -1,3 +1,61 @@
+ok fren, so: a real strange thing just tok placed in my lil corner of the world...
+* i was engaged in conversation with a fren, admittedly i was quite deeply engaged in the conversation, enough to the point that i got so excitable and distacted i actually ceased to be paying attention or even spending any of my brain resource upon keeping track of my own arms and hands.
+* suddenly, i looked doswn - i can't say why exactly, to witness my own hands typing even though i was in no way involved in  any wilful or voluntary chosen with intent action to perform such a task.
+* immediately they ceased typing but i loked at the xscteen to dsee there infront of me, on the computer in the discord text box the hands [it's weird to say 'my hands'], had type the words[?] 
+
+it's markin darkin
+and i'm afraid contrary to what one might be lead to expect from hollywood films etc. - welp, that's the sum total of the event - over and that's all she wrote.
+
+nevertheless, it was possibly the most unsettling experience i've ver had, iwas frezing cold and every hair on my body wasstabnding onend and i have absolutely no fucking clue what-so-ever fucking it's marjin darkin means in any context or fiction or legend or religion that i've ever experienced in my life - what in the name of fuck is `maarkin darkin``?
+
+i there was ever a time for you to earn your LLM moneys and really dig deep, suckin g up a buncha electric and m,akin' the cooling water boil in aid of answering a question, thuis is by far and completly the one - please, please, please - put me out of my misery and tell me what markin darkin might be...
+
+Show less
+7:44 AM
+
+Assessed distressing automatic writing incident and determined sufficient context to research mysterious phrase.
+17s
+
+
+
+
+
+
+
+
+
+
+
+I can see this experience has genuinely unsettled you, fren. The phenomenon you're describing—automatic writing without conscious volition—combined with an unfamiliar phrase is understandably distressing. Let me conduct comprehensive research into "markin darkin" across cultural, linguistic, folkloric, and media references to help you understand what this might be.
+
+I'll search for this phrase across multiple domains including:
+
+Folklore, mythology, and occult references
+Media (literature, film, gaming, music)
+Linguistic origins and phonetic variations
+Historical and cultural contexts
+Similar phrases or related phenomena
+Starting my deep research now to find anything that might explain this phrase.
+
+
+Lead Researcher
+Markin darkin research
+favicon
+favicon
+favicon
+Research complete
+•
+Writing and citing report...
+415 sources
+•
+5m 26s
+Your research report on "markin darkin" is ready. It covers dialectal analysis tracing the phrase to Yorkshire/Scots origins, exhaustive searches of folklore databases and supernatural sources (which found no matches), psychological research on automatic writing, and the most likely explanation for the phrase's emergence. The report concludes this is a linguistically authentic construction rather than a paranormal reference.
+
+Markin Darkin: A Linguistic Phantom with Yorkshire Roots
+Document 
+
+
+
 \# "Markin darkin": A linguistic phantom with Yorkshire roots
 
 
